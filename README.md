@@ -322,3 +322,7 @@ octave --eval 'addpath experiments; qr_orthogonality; rsvd_accuracy'
   using [CITATION.cff](CITATION.cff).
 - **License.** Released under the [MIT License](LICENSE)
   © Satvik Praveen.
+
+---
+
+If this was useful, a star helps others find it.
